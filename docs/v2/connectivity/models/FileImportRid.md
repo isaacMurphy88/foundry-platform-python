@@ -1,6 +1,6 @@
 # FileImportRid
 
-The Resource Identifier (RID) of a FileImport.
+The Resource Identifier (RID) of a FileImport (formerly known as a batch sync).
 
 
 ## Type

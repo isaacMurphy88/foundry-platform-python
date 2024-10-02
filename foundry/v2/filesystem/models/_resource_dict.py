@@ -30,7 +30,7 @@ from foundry.v2.filesystem.models._resource_path import ResourcePath
 from foundry.v2.filesystem.models._resource_rid import ResourceRid
 from foundry.v2.filesystem.models._resource_type import ResourceType
 from foundry.v2.filesystem.models._space_rid import SpaceRid
-from foundry.v2.filesystem.models._trashed_status import TrashedStatus
+from foundry.v2.filesystem.models._trash_status import TrashStatus
 
 
 class ResourceDict(TypedDict):
@@ -70,10 +70,10 @@ class ResourceDict(TypedDict):
     top level folders (spaces and projects), this is not updated by child updates for performance reasons.
     """
 
-    trashed: TrashedStatus
+    trashStatus: TrashStatus
     """
-    The trash status of the resource. If trashed, a resource can either be directly trashed or one
-    of its ancestors can be trashed.
+    The trash status of the Resource. If trashed, this could either be because the Resource itself has been
+    trashed or because one of its ancestors has been trashed.
     """
 
     parentFolderRid: FolderRid

@@ -13,8 +13,16 @@
 #  limitations under the License.
 
 
+from foundry.v2.connectivity.models._connection_rid import ConnectionRid
+from foundry.v2.connectivity.models._file_import import FileImport
+from foundry.v2.connectivity.models._file_import_dict import FileImportDict
+from foundry.v2.connectivity.models._file_import_display_name import FileImportDisplayName  # NOQA
 from foundry.v2.connectivity.models._file_import_rid import FileImportRid
 
 __all__ = [
+    "ConnectionRid",
+    "FileImport",
+    "FileImportDict",
+    "FileImportDisplayName",
     "FileImportRid",
 ]
