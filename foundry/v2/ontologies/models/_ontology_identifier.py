@@ -18,4 +18,4 @@ from __future__ import annotations
 import pydantic
 
 OntologyIdentifier = pydantic.StrictStr
-"""Either an ontology rid or an ontology api name."""
+"""Either an ontology RID or an ontology API name."""
