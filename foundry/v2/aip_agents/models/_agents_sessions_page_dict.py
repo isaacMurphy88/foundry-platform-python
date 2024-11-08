@@ -20,8 +20,8 @@ from typing import List
 from typing_extensions import NotRequired
 from typing_extensions import TypedDict
 
-from foundry.v2.aip_agents.models._page_token import PageToken
 from foundry.v2.aip_agents.models._session_dict import SessionDict
+from foundry.v2.core.models._page_token import PageToken
 
 
 class AgentsSessionsPageDict(TypedDict):
