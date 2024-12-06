@@ -18,9 +18,11 @@ from __future__ import annotations
 from foundry._core import Auth
 from foundry.v2.orchestration.build import BuildClient
 from foundry.v2.orchestration.schedule import ScheduleClient
+from foundry.v2.orchestration.schedule_version import ScheduleVersionClient
 
 
 class OrchestrationClient:
     def __init__(self, auth: Auth, hostname: str):
         self.Build = BuildClient(auth=auth, hostname=hostname)
         self.Schedule = ScheduleClient(auth=auth, hostname=hostname)
+        self.ScheduleVersion = ScheduleVersionClient(auth=auth, hostname=hostname)
