@@ -18,4 +18,4 @@ from __future__ import annotations
 from foundry._core.utils import RID
 
 ConnectionRid = RID
-"""The Resource Identifier (RID) of a Connection (formerly known as a source)."""
+"""The Resource Identifier (RID) of a Connection (also known as a source)."""
