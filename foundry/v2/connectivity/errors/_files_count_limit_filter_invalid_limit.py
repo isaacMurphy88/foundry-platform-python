@@ -25,7 +25,7 @@ from foundry._errors import PalantirRPCException
 
 
 class FilesCountLimitFilterInvalidLimitParameters(TypedDict):
-    """The `filesCount` field in the FilesCountLimitFilter must be strictly greater than 0."""
+    """The `filesCount` property in the FilesCountLimitFilter must be strictly greater than 0."""
 
     __pydantic_config__ = {"extra": "allow"}  # type: ignore
 
