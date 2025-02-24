@@ -21,7 +21,7 @@ from typing import Literal
 from typing_extensions import TypedDict
 
 from foundry._errors import NotFoundError
-from foundry.v2.orchestration.models._job_rid import JobRid
+from foundry.v2.core.models._job_rid import JobRid
 
 
 class JobNotFoundParameters(TypedDict):
