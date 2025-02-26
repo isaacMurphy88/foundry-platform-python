@@ -25,7 +25,7 @@ from foundry.v2.sql_queries.models._query_id import QueryId
 
 
 class CancelQueryPermissionDeniedParameters(TypedDict):
-    """Could not cancelQuery the Query."""
+    """Could not cancel the Query."""
 
     __pydantic_config__ = {"extra": "allow"}  # type: ignore
 
