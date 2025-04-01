@@ -11,6 +11,7 @@ This discriminator class uses the `type` field to differentiate between classes.
 | ------------ | -------------
 S3ConnectionConfigurationDict | s3
 RestConnectionConfigurationDict | rest
+SnowflakeConnectionConfigurationDict | snowflake
 JdbcConnectionConfigurationDict | jdbc
 
 
