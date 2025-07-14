@@ -5,7 +5,8 @@ OntologyInterfaceObjectType
 ## Properties
 | Name | Type | Required | Description |
 | ------------ | ------------- | ------------- | ------------- |
-**interface_type_api_name** | InterfaceTypeApiName | Yes |  |
+**interface_type_api_name** | Optional[InterfaceTypeApiName] | No |  |
+**interface_type_rid** | Optional[InterfaceTypeRid] | No |  |
 **type** | Literal["interfaceObject"] | Yes | None |
 
 
